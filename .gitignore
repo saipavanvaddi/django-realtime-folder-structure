@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.env.*
+!.env.example
+!.env.dev.example
+!.env.stg.example
+!.env.prod.example
+!.env.test.example
+.venv/
+venv/
+ENV/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+/media
+/staticfiles
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dylib
+*.pyd
+
+# Pytest
+.pytest_cache/
+
+# Docker
+docker-compose.override.yml
+
+# macOS
+.DS_Store

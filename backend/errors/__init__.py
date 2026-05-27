@@ -1,0 +1,1 @@
+"""Shared error handling and custom exception classes.""
